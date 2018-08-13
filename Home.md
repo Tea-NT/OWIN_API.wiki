@@ -2,7 +2,7 @@ Welcome to the OWIN_API wiki!
 从控制台应用开始，一层一层搭起来
 - 控制台应用
 - Web API返回json数据
-- SignalR 类通讯 类似于RPC
+- SignalR 类通讯 类似于RPC调用
 - EF 连接Sqlite （Code First）
 - Vue和Element ui前端来展示数据
 
